@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Berita AK3U Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigasi -->
+    <nav>
+        <div class="logo">Portal <span>AK3U</span></div>
+        <div class="nav-links">
+            <button id="nav-home" onclick="showSection('home')">Beranda</button>
+            <button id="nav-login" onclick="showSection('login-section')">Login Admin</button>
+            <button id="nav-admin" class="hidden" onclick="showSection('admin-section')">Dashboard</button>
+            <button id="nav-logout" class="hidden" onclick="logout()">Logout</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Section: Beranda (Tampilan Publik) -->
+        <section id="home">
+            <header class="hero">
+                <h1>Info Keselamatan & Kesehatan Kerja</h1>
+                <p>Update regulasi dan berita HSE terbaru untuk para profesional K3.</p>
+            </header>
+            <div id="news-container" class="news-grid">
+                <!-- Berita akan muncul di sini -->
+            </div>
+        </section>
+
+        <!-- Section: Login -->
+        <section id="login-section" class="hidden">
+            <div class="form-card">
+                <h2>Login Admin</h2>
+                <input type="text" id="username" placeholder="Username (admin)">
+                <input type="password" id="password" placeholder="Password (123)">
+                <button class="btn-primary" onclick="login()">Masuk</button>
+            </div>
+        </section>
+
+        <!-- Section: Admin (Buat Berita) -->
+        <section id="admin-section" class="hidden">
+            <div class="form-card">
+                <h2>Buat Data Berita K3</h2>
+                <input type="text" id="news-title" placeholder="Judul Berita">
+                <textarea id="news-content" placeholder="Isi Berita" rows="5"></textarea>
+                <input type="text" id="news-image" placeholder="URL Gambar (Opsional)">
+                <button class="btn-success" onclick="saveNews()">Simpan ke Portal</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

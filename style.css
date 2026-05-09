@@ -1,0 +1,100 @@
+:root {
+    --primary-color: #2e7d32; /* Hijau K3 */
+    --accent-color: #fbc02d; /* Kuning Safety */
+    --bg-color: #f4f7f6;
+    --dark-text: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: var(--bg-color);
+    color: var(--dark-text);
+}
+
+.hidden { display: none !important; }
+
+/* Navigasi */
+nav {
+    background: #fff;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { font-weight: bold; font-size: 1.5rem; color: var(--primary-color); }
+.logo span { color: var(--accent-color); }
+
+.nav-links button {
+    background: none;
+    border: none;
+    margin-left: 15px;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, var(--primary-color), #1b5e20);
+    color: white;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+/* Grid Berita */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.news-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.news-card:hover { transform: translateY(-5px); }
+.news-card img { width: 100%; height: 180px; object-fit: cover; }
+.news-card-content { padding: 15px; }
+
+/* Form Card */
+.form-card {
+    max-width: 500px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-primary { background: var(--primary-color); color: white; width: 100%; }
+.btn-success { background: #28a745; color: white; width: 100%; }
